@@ -1,4 +1,4 @@
-package com.training.chat_app.config;
+package config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.messaging.simp.config.MessageBrokerRegistry;
