@@ -14,7 +14,7 @@ public class ChatController {
         return message;
     }
 
-    @GetMapping
+    @GetMapping("/chat")
     public String chat(){
         return "chat"; //chat is the name of our thymeleaf template
     }

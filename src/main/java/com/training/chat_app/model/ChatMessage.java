@@ -1,9 +1,5 @@
 package com.training.chat_app.model;
 
-import jdk.jfr.DataAmount;
-
-import java.util.Objects;
-
 public class ChatMessage {
     private Long id;
     private String sender;
